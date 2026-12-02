@@ -127,6 +127,7 @@ TBD
 - [Taostats](https://taostats.io/) - Block explorer for the Bittensor network
 - [Bittensor Insights](https://www.bittensor-insights.com/) - Posts and Insights around the Bittensor Network
 - [Taohub.ai](https://taohub.ai/) - Explorer and analytics platform for the Bittensor Network
+- [Iteradian](https://iteradian.com/) - Managed RPC endpoint for Bittensor (Finney): JSON-RPC over HTTPS and WebSocket, node failover, free tier.
 
 [🔼 Back to Top](#table-of-contents)
 
